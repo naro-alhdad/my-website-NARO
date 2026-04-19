@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="myFunctions.js"></script>
+    <title>الوجبات</title>
+</head>
+<body>
+    <nav><a href="home.html">الرئيسية</a> | <a href="AboutUs.html">من نحن</a> | <a href="Meals.html">الوجبات</a></nav>
+    <table>
+        <br>
+        <strong style="display: block; text-align: center;">قائمة المأكولات البحرية</strong> 
+        <tr>
+            <th>الرمز</th><th>الوجبة</th><th>السعر</th><th>إظهار التفاصيل</th><th>اختيار</th>
+        </tr>
+        <tr>
+            <td>SF-001</td>
+            <td>وجبة سمك أجاج مشوي</td>
+            <td><span class="price">200000</span> ل.س</td>
+            <td><input type="checkbox" class="show-details"></td>
+            <td><input type="checkbox" class="select-meal"></td>
+        </tr>
+        <tr class="details">
+            <td colspan="5">تصنيف: مأكولات بحرية.<hr>
+            المكونات الأساسية: 
+            <li>سمك أجاج طازج</li>
+            التتبيلة:
+            <li>ربع كوب زيت زيتون</li>
+            <li>عصير ليمون</li>
+            <li>4 فصوص ثوم مهروس</li>
+            <li>ملعقة كبيرة معجون فليفلة</li>
+            البهارات:
+            <li>ملعقة صغيرة ملح وفلفل </li>
+            <li>ملعقة صغيرة كمون وبابريكا </li>
+            <li>ملعقة صغيرة كزبرة مطحونة </li>
+            <img src="سمك اجاج.png" alt="وجبة سمك أجاج مشوي" style="width: 50%; margin-top: 10px;">
+        </td>
+        </tr>
+        <tr>
+            <td>SF-002</td>
+            <td>وجبة قريدس مقلي</td>
+            <td><span class="price">175000</span> ل.س</td>
+            <td><input type="checkbox" class="show-details"></td>
+            <td><input type="checkbox" class="select-meal"></td>
+        </tr>
+        <tr class="details">
+            <td colspan="5">تصنيف: مأكولات بحرية.<hr> 
+            <ul>المكونات الأساسية:</ul>
+            <li>قريدس منظف</li>
+            <ul>التتبيلة:</ul> 
+            <li>كوب دقيق</li>
+            <li>ربع كوب نشا</li>
+            <li>ملعقة صغيرة بيكينج باودر</li>
+            <li>عصير ليمون</li>
+            <ul> البهارات:</ul>
+            <li>ملعقة صغيرة ملح وفلفل </li>
+            <li>ملعقة صغيرة بابريكا </li>
+            <li>بودرة ثوم وبصل </li>
+            <hr> اضافات جانبية: صوص التارتار أو صوص الديناميت.<br>
+            <ul> صوص الترتار:</ul>
+            <li>مايونيز، مخلل مفروم، ثوم، عصير ليمون</li>
+            <ul>صوص الديناميت:</ul>
+            <li>مايونيز، كتشب، صلصة حارة </li>
+            <img src="قريدس مقلي.png" alt="وجبة قريدس مقلي" style="width: 50%; margin-top: 10px;">
+
+            </td>
+        </tr>
+            <tr>
+                <td>SF-003</td>
+                <td>صيادية سمك</td>
+                <td><span class="price">100000</span> ل.س</td>
+                <td><input type="checkbox" class="show-details"></td>
+                <td><input type="checkbox" class="select-meal"></td>
+            </tr>
+            <tr class="details">
+                <td colspan="5">تصنيف: مأكولات بحرية.<hr>سمك مطهو مع الأرز بني والبهارات
+                    <ul>المكونات الرئيسية:</ul>
+                    <li>سمك هامور</li>
+                    <li>أرز بني</li>
+                    <li>بصل مقطع إلى جوانح</li>
+                    <ul>البهارات:</ul>
+                    <li>كمون، كزبرة يابسة</li>
+                    <li>قرفة، كركم</li>
+                    <li>ملح، فلفل اسود</li>
+                    <ul>المكسرات:</ul>
+                    <li>صنوبر </li>
+                    <li>كاجو </li>
+                    <hr>ملاحظة: يختلف سعر الطبق حسب نوع السمك (فيليه، هامور، مقلي، مشوي)
+                </td>
+            </tr>
+            <tr>
+                <td>SF-004</td>
+                <td>وجبة سمك بوري مشوي لشخصين</td>
+                <td><span class="price">110000</span> ل.س</td>
+                <td><input type="checkbox" class="show-details"></td>
+                <td><input type="checkbox" class="select-meal"></td>
+            </tr>
+            <tr class="details">
+                <td colspan="5">تصنيف: مأكولات بحرية.<hr>
+                المكونات الأساسية: 
+                <li>4 أسماك بوري أحمر، مغسول ومنظف</li>
+            <li>بضعة أوراق من الأوريجانو الطازج، مقطعة</li>
+            الصلصة:
+            <li>ملعقة كبيرة زيت زيتون</li>
+            <li>3 فصوص ثوم مقطعة بشكل ناعم</li>
+            <li>1 حبة فلفل أحمر طازج، منزوعة البزوج ومقطعة إلى شرائح رفيعة</li>
+            <li>بضعة اغصان من اكليل الجبل الطازجة</li>
+            <li>6 حبات طماطم طرية مفرومة</li>
+            <li>1/2 ليمونة معصورة</li>
+            <li>ضمة صغيرة من البقدونس الطازج المفروم</li>
+            البهارات:
+            <li>ملعقة صغيرة ملح  </li>
+            <li>ملعقة صغيرة فلفل اسود </li>
+            <img src="سمك بوري مشوي.png" alt="وجبة سمك أجاج مشوي" style="width: 50%; margin-top: 10px;">
+            </td>
+            </tr>
+
+            <tr>
+                <td>SF-005</td>
+                <td>طاجن سمك بالخضروات</td>
+                <td><span class="price">100000</span> ل.س</td>
+                <td><input type="checkbox" class="show-details"></td>
+                <td><input type="checkbox" class="select-meal"></td>
+            </tr>
+            <tr class="details">
+                <td colspan="5">تصنيف: مأكولات بحرية.<hr>
+               <ul>المكونات الأساسية:</ul>  
+                <li> سمك فيليه مغسول</li>
+            <li>بطاطا </li>
+            <li>جزر </li>
+            <li>بصل </li>
+            <li>فليفلة الوان </li>
+            <li>صلصة البندورة  </li>
+            <li>كرفس</li>
+            <ul>الصلصة:</ul>
+            <li>زيت زيتون</li>
+            <li> فصوص ثوم مهروس  </li>
+            <li> فلفل اخضر حار  </li>
+            <li> ليمونة معصورة</li>
+            <ul>البهارات:</ul>
+            <li>ملعقة صغيرة ملح  </li>
+            <li>ملعقة صغيرة فلفل اسود </li>
+            <li>ملعقة كبيرة كمون </li>
+            <li>ملعقة صغيرة كزبرة </li>
+            <li>ملعقة صغيرة بابريكا </li>
+            <li>ملعقتان كبيرة من صلصة الطماطم </li>
+            </td>
+            </tr>
+
+    </table>
+
+    <button id="btn-continue" class="btn-cta">متابعة</button>
+
+    <form id="order-form" style="display: none;" >
+        <h3>من فضلك قم بتعبئة بياناتك</h3>
+        <div class="form-group">
+            <label>الاسم الكامل (باللغة العربية فقط):</label>
+            <input type="text" id="full-name" placeholder="ناريمان الحداد" >
+        </div>
+        <div class="form-group">
+            <label>الرقم الوطني (11 خانة):</label>
+            <input type="text" id="national-id" placeholder="01XXXXXXXXX" required>
+        </div>
+        <div class="form-group">
+            <label>تاريخ الولادة :</label>
+            <input type="text" id="birth-date" placeholder="dd-mm-yyyy" >
+        </div>
+        <div class="form-group">
+            <label>رقم الموبايل:</label>
+            <input type="tel" id="mobile-phone" placeholder="09XXXXXXXX" >
+        </div>
+        <div class="form-group">
+            <label>البريد الإلكتروني:</label>
+            <input type="email" id="email" placeholder="example@gmail.com" >
+        </div>
+        <button type="submit">تأكيد وإرسال الطلب</button>
+    </form>
+</body>
+</html>
